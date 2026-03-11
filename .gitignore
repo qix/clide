@@ -1,6 +1,7 @@
 build/
 dist/
 tooler.egg-info/
+clide.egg-info/
 __pycache__
 ve/
 .envrc
